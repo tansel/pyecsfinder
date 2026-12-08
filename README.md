@@ -1,5 +1,7 @@
 # PyECSFinder
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985947.svg)](https://doi.org/10.5281/zenodo.24985947)
+
 A Python reimplementation of [ECSFinder](https://github.com/VandaLovejoy/ECSFinder)
 (Gaonac'h-Lovejoy et al., *Nucleic Acids Research* 2025,
 [gkaf780](https://doi.org/10.1093/nar/gkaf780)). It scans multiple genome
