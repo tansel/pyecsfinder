@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyecsfinder"
+version = "0.1.0"
+description = "Python ECSFinder: evolutionarily conserved RNA structures from genome alignments"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Tansel Ersavas" }]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+pyecsfinder = "pyecsfinder.cli:main"
+pyecsfinder-merge = "pyecsfinder.cli:merge_main"
+pyecsfinder-vote = "pyecsfinder.cli:vote_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pyecsfinder = ["data/*.gz", "data/*.R", "data/*.rds", "data/*.aln", "data/SHA256SUMS"]
+
+[tool.coverage.run]
+source = ["pyecsfinder"]
+concurrency = ["multiprocessing"]
+parallel = true
+sigterm = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false

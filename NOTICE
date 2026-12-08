@@ -1,0 +1,23 @@
+PyECSFinder
+Copyright 2026 Tansel Ersavas
+
+PyECSFinder is a Python reimplementation of ECSFinder:
+  Gaonac'h-Lovejoy V, Mattick JS, Sauvageau M, Smith MA. ECSFinder: optimized prediction of
+  evolutionarily conserved RNA secondary structures from genome sequences.
+  Nucleic Acids Research 2025, 53, gkaf780. doi:10.1093/nar/gkaf780
+  https://github.com/VandaLovejoy/ECSFinder
+
+The trained random forest (src/pyecsfinder/data/final_rf_model.rds) and the
+files exported from it (forest.tsv.gz, forest_check.tsv.gz) come from ECSFinder.
+The ECSFinder example alignment (tests/fixtures/example.maf) and the files cut
+from it (tests/fixtures/example_block1.stk, src/pyecsfinder/data/sissiz_check.aln)
+come from ECSFinder too. Vanda Gaonac'h-Lovejoy gave permission in December 2026
+to use and release them here under the Apache License 2.0.
+
+patches/sissiz-3.0-sci-init.patch changes SISSIz 3.0 (Copyright Tanja Gesell,
+Stefan Washietl and Lorenz Perschy) and is under the GNU General Public License,
+version 2 or later, LICENSES/GPL-2.0-or-later.txt.
+
+examples/data/mir21.hg38.multiz30way.maf is an excerpt of the UCSC Genome
+Browser's hg38 multiz30way alignment; its source and notices are in
+examples/README.md.

@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Modifies SISSIz 3.0, Copyright Tanja Gesell, Stefan Washietl and Lorenz Perschy.
+# Sets the two sums SISSIz 3.0 reads before it initialises them (the SCI and GC content).
+--- a/src/SISSIz.c
++++ b/src/SISSIz.c
+@@ -1128,7 +1128,7 @@
+ 
+     //Calculate SCI 
+     if (args.sci_given) {
+-    float e_mean; 
++    float e_mean = 0.0; 
+     sci= MFE; 
+     for (i=0;inputAln[i]!=NULL;i++){
+         tmpAln[i]=inputAln[i]->seq;
+@@ -1146,6 +1146,7 @@
+     // Calculate GC content 
+     
+     float gaps_temp=0; 
++    gc_content = 0.0; 
+     for (i=0;inputAln[i]!=NULL;i++){
+         tmpAln[i]=inputAln[i]->seq; 
+         for (j=0;j<L;j++) {
