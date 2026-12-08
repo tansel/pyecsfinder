@@ -8,3 +8,4 @@ htmlcov/
 examples/out/
 source/
 .DS_Store
+bench/results/

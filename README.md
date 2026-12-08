@@ -15,7 +15,7 @@ file and worked examples on a real alignment.
 
 ## Status
 
-Version 0.1.0.
+Version 0.1.1.
 
 - **Same results as Java when asked.** With `--legacy` it reproduces Java ECSFinder
   at commit 4fe5ac7 exactly (same candidates, every feature identical, same calls)
@@ -61,6 +61,11 @@ It needs RNALalifold and RNAalifold (ViennaRNA), a patched SISSIz 3.0 and R-scap
 `PATH`, plus `mafft-ginsi` for `-mafft` or `--paper`. `examples/run_examples.sh`
 runs every example of the manual. From Python: `pyecsfinder.scan()`,
 `pyecsfinder.score()`, `pyecsfinder.vote_runs()`.
+
+## Benchmarks
+
+`bench/` holds the benchmark behind the application note: the plan, the harness,
+the analysis and every run record. See [bench/README.md](bench/README.md).
 
 ## Tests
 

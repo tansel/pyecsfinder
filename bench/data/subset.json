@@ -1,0 +1,491 @@
+{
+ "per_category": 6,
+ "files": [
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00001_file_6.maf",
+   "category": "50_65_10species",
+   "family": "RF00001",
+   "insert": [
+    229,
+    348
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00002_file_7.maf",
+   "category": "50_65_10species",
+   "family": "RF00002",
+   "insert": [
+    184,
+    338
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00002_file_8.maf",
+   "category": "50_65_10species",
+   "family": "RF00002",
+   "insert": [
+    231,
+    385
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_1.maf",
+   "category": "50_65_10species",
+   "family": "RF00004",
+   "insert": [
+    246,
+    418
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_6.maf",
+   "category": "50_65_10species",
+   "family": "RF00004",
+   "insert": [
+    253,
+    444
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_8.maf",
+   "category": "50_65_10species",
+   "family": "RF00004",
+   "insert": [
+    219,
+    411
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_20species_output_2025/RF00004_file_7.maf",
+   "category": "50_65_20species",
+   "family": "RF00004",
+   "insert": [
+    219,
+    414
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_20species_output_2025/RF00010_file_2.maf",
+   "category": "50_65_20species",
+   "family": "RF00010",
+   "insert": [
+    218,
+    553
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_20species_output_2025/RF00010_file_3.maf",
+   "category": "50_65_20species",
+   "family": "RF00010",
+   "insert": [
+    224,
+    592
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_20species_output_2025/RF00011_file_18.maf",
+   "category": "50_65_20species",
+   "family": "RF00011",
+   "insert": [
+    185,
+    561
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_20species_output_2025/RF00011_file_6.maf",
+   "category": "50_65_20species",
+   "family": "RF00011",
+   "insert": [
+    248,
+    556
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_20species_output_2025/RF00026_file_8.maf",
+   "category": "50_65_20species",
+   "family": "RF00026",
+   "insert": [
+    240,
+    348
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_5species_output_2025/RF00001_file_1.maf",
+   "category": "50_65_5species",
+   "family": "RF00001",
+   "insert": [
+    266,
+    390
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_5species_output_2025/RF00003_file_2.maf",
+   "category": "50_65_5species",
+   "family": "RF00003",
+   "insert": [
+    260,
+    423
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_5species_output_2025/RF00005_file_1.maf",
+   "category": "50_65_5species",
+   "family": "RF00005",
+   "insert": [
+    244,
+    315
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_5species_output_2025/RF00005_file_3.maf",
+   "category": "50_65_5species",
+   "family": "RF00005",
+   "insert": [
+    273,
+    346
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_5species_output_2025/RF00008_file_2.maf",
+   "category": "50_65_5species",
+   "family": "RF00008",
+   "insert": [
+    250,
+    304
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_5species_output_2025/RF00010_file_1.maf",
+   "category": "50_65_5species",
+   "family": "RF00010",
+   "insert": [
+    241,
+    664
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_10species_output_2025/RF00002_file_10.maf",
+   "category": "65_80_10species",
+   "family": "RF00002",
+   "insert": [
+    232,
+    385
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_10species_output_2025/RF00002_file_2.maf",
+   "category": "65_80_10species",
+   "family": "RF00002",
+   "insert": [
+    280,
+    433
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_10species_output_2025/RF00002_file_4.maf",
+   "category": "65_80_10species",
+   "family": "RF00002",
+   "insert": [
+    279,
+    433
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_10species_output_2025/RF00011_file_4.maf",
+   "category": "65_80_10species",
+   "family": "RF00011",
+   "insert": [
+    279,
+    611
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_10species_output_2025/RF00012_file_6.maf",
+   "category": "65_80_10species",
+   "family": "RF00012",
+   "insert": [
+    207,
+    424
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_10species_output_2025/RF00017_file_1.maf",
+   "category": "65_80_10species",
+   "family": "RF00017",
+   "insert": [
+    275,
+    574
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_20species_output_2025/RF00011_file_12.maf",
+   "category": "65_80_20species",
+   "family": "RF00011",
+   "insert": [
+    300,
+    637
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_20species_output_2025/RF00017_file_9.maf",
+   "category": "65_80_20species",
+   "family": "RF00017",
+   "insert": [
+    186,
+    472
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_20species_output_2025/RF00026_file_9.maf",
+   "category": "65_80_20species",
+   "family": "RF00026",
+   "insert": [
+    232,
+    339
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_20species_output_2025/RF00083_file_11.maf",
+   "category": "65_80_20species",
+   "family": "RF00083",
+   "insert": [
+    208,
+    423
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_20species_output_2025/RF00083_file_5.maf",
+   "category": "65_80_20species",
+   "family": "RF00083",
+   "insert": [
+    205,
+    420
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_20species_output_2025/RF00083_file_8.maf",
+   "category": "65_80_20species",
+   "family": "RF00083",
+   "insert": [
+    199,
+    414
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_5species_output_2025/RF00002_file_2.maf",
+   "category": "65_80_5species",
+   "family": "RF00002",
+   "insert": [
+    245,
+    391
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_5species_output_2025/RF00002_file_3.maf",
+   "category": "65_80_5species",
+   "family": "RF00002",
+   "insert": [
+    267,
+    421
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_5species_output_2025/RF00008_file_1.maf",
+   "category": "65_80_5species",
+   "family": "RF00008",
+   "insert": [
+    284,
+    338
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_5species_output_2025/RF00015_file_3.maf",
+   "category": "65_80_5species",
+   "family": "RF00015",
+   "insert": [
+    221,
+    362
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_5species_output_2025/RF00017_file_3.maf",
+   "category": "65_80_5species",
+   "family": "RF00017",
+   "insert": [
+    282,
+    581
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/65_80_5species_output_2025/RF00026_file_1.maf",
+   "category": "65_80_5species",
+   "family": "RF00026",
+   "insert": [
+    254,
+    364
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_10species_output_2025/RF00061_file_7.maf",
+   "category": "80_95_10species",
+   "family": "RF00061",
+   "insert": [
+    258,
+    611
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_10species_output_2025/RF00061_file_8.maf",
+   "category": "80_95_10species",
+   "family": "RF00061",
+   "insert": [
+    256,
+    505
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_10species_output_2025/RF00061_file_9.maf",
+   "category": "80_95_10species",
+   "family": "RF00061",
+   "insert": [
+    300,
+    652
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_10species_output_2025/RF00100_file_4.maf",
+   "category": "80_95_10species",
+   "family": "RF00100",
+   "insert": [
+    255,
+    569
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_10species_output_2025/RF00100_file_5.maf",
+   "category": "80_95_10species",
+   "family": "RF00100",
+   "insert": [
+    292,
+    623
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_10species_output_2025/RF00100_file_7.maf",
+   "category": "80_95_10species",
+   "family": "RF00100",
+   "insert": [
+    288,
+    621
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_20species_output_2025/RF00061_file_11.maf",
+   "category": "80_95_20species",
+   "family": "RF00061",
+   "insert": [
+    266,
+    619
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_20species_output_2025/RF00061_file_12.maf",
+   "category": "80_95_20species",
+   "family": "RF00061",
+   "insert": [
+    292,
+    644
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_20species_output_2025/RF00061_file_13.maf",
+   "category": "80_95_20species",
+   "family": "RF00061",
+   "insert": [
+    279,
+    632
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_20species_output_2025/RF00061_file_15.maf",
+   "category": "80_95_20species",
+   "family": "RF00061",
+   "insert": [
+    279,
+    596
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_20species_output_2025/RF00061_file_16.maf",
+   "category": "80_95_20species",
+   "family": "RF00061",
+   "insert": [
+    277,
+    604
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_20species_output_2025/RF00061_file_9.maf",
+   "category": "80_95_20species",
+   "family": "RF00061",
+   "insert": [
+    244,
+    596
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_5species_output_2025/RF00002_file_2.maf",
+   "category": "80_95_5species",
+   "family": "RF00002",
+   "insert": [
+    187,
+    340
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_5species_output_2025/RF00007_file_3.maf",
+   "category": "80_95_5species",
+   "family": "RF00007",
+   "insert": [
+    208,
+    358
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_5species_output_2025/RF00007_file_4.maf",
+   "category": "80_95_5species",
+   "family": "RF00007",
+   "insert": [
+    286,
+    437
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_5species_output_2025/RF00008_file_2.maf",
+   "category": "80_95_5species",
+   "family": "RF00008",
+   "insert": [
+    256,
+    309
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_5species_output_2025/RF00017_file_2.maf",
+   "category": "80_95_5species",
+   "family": "RF00017",
+   "insert": [
+    267,
+    557
+   ]
+  },
+  {
+   "path": "/Users/tansel/Dev/ECSFinder/hybrid_blocks/80_95_5species_output_2025/RF00061_file_2.maf",
+   "category": "80_95_5species",
+   "family": "RF00061",
+   "insert": [
+    287,
+    640
+   ]
+  }
+ ]
+}

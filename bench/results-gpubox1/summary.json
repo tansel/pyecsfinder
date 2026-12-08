@@ -1,0 +1,1577 @@
+{
+ "machines": [
+  "gpubox1",
+  "mac"
+ ],
+ "subset_files": 54,
+ "records": {
+  "gpubox1:J-s1": {
+   "port_commit": "044a14f7c1bf537608381b53658af4bef99708f5",
+   "sissiz_sha256": "004517eeb37b7526ae5d46c651d560a24432477edd976ae1c59b6f0e28749beb",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/work/sissiz_bundled_seeded/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 3813.6,
+   "failed_files": [],
+   "scored": 330
+  },
+  "gpubox1:P-leg": {
+   "port_commit": "044a14f7c1bf537608381b53658af4bef99708f5",
+   "sissiz_sha256": "004517eeb37b7526ae5d46c651d560a24432477edd976ae1c59b6f0e28749beb",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-bundled/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 3667.9,
+   "failed_files": [],
+   "scored": 330
+  },
+  "gpubox1:P-unp": {
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "sissiz_sha256": "004517eeb37b7526ae5d46c651d560a24432477edd976ae1c59b6f0e28749beb",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-bundled/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 5711.3,
+   "failed_files": [],
+   "scored": 411
+  },
+  "gpubox1:P-def": {
+   "port_commit": "044a14f7c1bf537608381b53658af4bef99708f5",
+   "sissiz_sha256": "56f87b90fc61f27fcaf8420e3144ba59c4f3e2a699197dfd50746ad742391608",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-patched/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 5599.8,
+   "failed_files": [],
+   "scored": 411
+  },
+  "gpubox1:P-seed2": {
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "sissiz_sha256": "56f87b90fc61f27fcaf8420e3144ba59c4f3e2a699197dfd50746ad742391608",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-patched/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 5597.7,
+   "failed_files": [],
+   "scored": 405
+  },
+  "gpubox1:P-def-s1001": {
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "sissiz_sha256": "56f87b90fc61f27fcaf8420e3144ba59c4f3e2a699197dfd50746ad742391608",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-patched/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 5606.1,
+   "failed_files": [],
+   "scored": 402
+  },
+  "gpubox1:P-legp": {
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "sissiz_sha256": "56f87b90fc61f27fcaf8420e3144ba59c4f3e2a699197dfd50746ad742391608",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-patched/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 3186.7,
+   "failed_files": [],
+   "scored": 330
+  },
+  "gpubox1:P-fixp": {
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "sissiz_sha256": "56f87b90fc61f27fcaf8420e3144ba59c4f3e2a699197dfd50746ad742391608",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-patched/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 5600.3,
+   "failed_files": [],
+   "scored": 397
+  },
+  "gpubox1:P-pre": {
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "sissiz_sha256": "56f87b90fc61f27fcaf8420e3144ba59c4f3e2a699197dfd50746ad742391608",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/pyecsfinder-bench/sissiz-patched/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 3452.5,
+   "failed_files": [],
+   "scored": 325
+  },
+  "gpubox1:P-gpu": {
+   "port_commit": "0442278708254acb43d88a49ae77113e69b0dfe7",
+   "sissiz_sha256": "d4ea1e05eea24187774b9a04e58aa451835c0d05b18b26421473b5ed3122bd55",
+   "tools": {
+    "RNALalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNALalifold",
+    "RNAalifold": "/home/tansel/Dev/pyecsfinder-bench/env/bin/RNAalifold",
+    "R-scape": "/home/tansel/Dev/pyecsfinder-bench/rscape/bin/R-scape",
+    "SISSIz": "/home/tansel/Dev/sissiz-gpu/work/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 155.5,
+   "failed_files": [],
+   "scored": 411
+  },
+  "mac:J-u1": {
+   "port_commit": "f1a4c6050d40a117e9322695a7cd1cb9530ad420",
+   "sissiz_sha256": "d4946fe0137c551836b723557ed6b04ad0ce0b26bbcfccab61f28d1d4bc2ffcc",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-inst/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1166.7,
+   "failed_files": [],
+   "scored": 316
+  },
+  "mac:J-u2": {
+   "port_commit": "f1a4c6050d40a117e9322695a7cd1cb9530ad420",
+   "sissiz_sha256": "d4946fe0137c551836b723557ed6b04ad0ce0b26bbcfccab61f28d1d4bc2ffcc",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-inst/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1123.8,
+   "failed_files": [],
+   "scored": 324
+  },
+  "mac:J-s1": {
+   "port_commit": "6c7c988df61fe2fa6c7b96990b4804073ec60133",
+   "sissiz_sha256": "d4946fe0137c551836b723557ed6b04ad0ce0b26bbcfccab61f28d1d4bc2ffcc",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/benchwork/sissiz_bundled_seeded/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1172.4,
+   "failed_files": [],
+   "scored": 326
+  },
+  "mac:J-s2": {
+   "port_commit": "6c7c988df61fe2fa6c7b96990b4804073ec60133",
+   "sissiz_sha256": "d4946fe0137c551836b723557ed6b04ad0ce0b26bbcfccab61f28d1d4bc2ffcc",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/benchwork/sissiz_bundled_seeded/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1219.4,
+   "failed_files": [],
+   "scored": 326
+  },
+  "mac:P-leg": {
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "sissiz_sha256": "d4946fe0137c551836b723557ed6b04ad0ce0b26bbcfccab61f28d1d4bc2ffcc",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-inst/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1123.7,
+   "failed_files": [],
+   "scored": 326
+  },
+  "mac:P-unp": {
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "sissiz_sha256": "d4946fe0137c551836b723557ed6b04ad0ce0b26bbcfccab61f28d1d4bc2ffcc",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-inst/bin/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1525.3,
+   "failed_files": [],
+   "scored": 411
+  },
+  "mac:P-def": {
+   "port_commit": "f1a4c6050d40a117e9322695a7cd1cb9530ad420",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1391.8,
+   "failed_files": [],
+   "scored": 411
+  },
+  "mac:P-def-c5": {
+   "port_commit": "f1a4c6050d40a117e9322695a7cd1cb9530ad420",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 5,
+   "wall_s": 2619.0,
+   "failed_files": [],
+   "scored": 411
+  },
+  "mac:P-seed2": {
+   "port_commit": "f1a4c6050d40a117e9322695a7cd1cb9530ad420",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1552.5,
+   "failed_files": [],
+   "scored": 405
+  },
+  "mac:P-def-s1001": {
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1478.6,
+   "failed_files": [],
+   "scored": 402
+  },
+  "mac:P-legp": {
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 853.8,
+   "failed_files": [],
+   "scored": 330
+  },
+  "mac:P-fixp": {
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 1430.0,
+   "failed_files": [],
+   "scored": 397
+  },
+  "mac:P-pre": {
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "sissiz_sha256": "baeaf18e56b98abf735d1ab82580834c0b2302f15db85343c2cbdb00425ca54d",
+   "tools": {
+    "RNALalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNALalifold",
+    "RNAalifold": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/venv/bin/RNAalifold",
+    "R-scape": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/rscape-inst/bin/R-scape",
+    "SISSIz": "/private/tmp/claude-501/-Users-tansel-Dev-ECSFinder/94d94a6c-1fc9-4706-82ee-ad31a0564079/scratchpad/sissiz-patched/src/SISSIz"
+   },
+   "workers": 12,
+   "wall_s": 866.8,
+   "failed_files": [],
+   "scored": 325
+  }
+ },
+ "gpubox1": {
+  "B1_parity_java_vs_legacy": {
+   "n": [
+    330,
+    330
+   ],
+   "only_first": 0,
+   "only_second": 0,
+   "max_rel_diff": 2.0468472200184222e-16,
+   "label_mismatches": 0,
+   "equal": true
+  },
+  "B6_speed_memory": {
+   "machine": "gpubox1",
+   "java_total_s": 3812.7,
+   "port_total_s": 3667.9,
+   "median_per_file_ratio_java_over_port": 1.077,
+   "java_max_rss_mb": 394.5,
+   "port_max_rss_mb": 95.0,
+   "note": "same files, tools, SISSIz build and seed, run file by file with the same worker count; RSS is the largest single process, not the sum over workers"
+  },
+  "java_seeded_labelled": {
+   "scored": 330,
+   "scored_true": 180,
+   "scored_antisense": 100,
+   "tp_calls": 145,
+   "true_tp_calls": 93,
+   "precision": 0.6414,
+   "sense_tp_calls": 116,
+   "sense_precision": 0.8017,
+   "antisense_tp_calls": 29,
+   "inserts_found": 31,
+   "inserts": 54,
+   "insert_recall": 0.5741,
+   "auc_scored": 0.6424,
+   "sci_nonpositive": 0,
+   "sci_outside_training_range": 0
+  },
+  "B1_positive_control_java_vs_fixes": {
+   "n": [
+    330,
+    397
+   ],
+   "only_first": 112,
+   "only_second": 179,
+   "max_rel_diff": 0.30127576054955835,
+   "label_mismatches": 0,
+   "equal": false
+  },
+  "B2d_seed_spread": {
+   "machine": "gpubox1",
+   "seeds": [
+    999,
+    1001,
+    1234
+   ],
+   "per_seed": {
+    "1234": {
+     "scored": 411,
+     "scored_true": 183,
+     "scored_antisense": 175,
+     "tp_calls": 189,
+     "true_tp_calls": 105,
+     "precision": 0.5556,
+     "sense_tp_calls": 130,
+     "sense_precision": 0.8077,
+     "antisense_tp_calls": 59,
+     "inserts_found": 33,
+     "inserts": 54,
+     "insert_recall": 0.6111,
+     "auc_scored": 0.6519,
+     "sci_nonpositive": 0,
+     "sci_outside_training_range": 0
+    },
+    "999": {
+     "scored": 405,
+     "scored_true": 181,
+     "scored_antisense": 175,
+     "tp_calls": 180,
+     "true_tp_calls": 95,
+     "precision": 0.5278,
+     "sense_tp_calls": 118,
+     "sense_precision": 0.8051,
+     "antisense_tp_calls": 62,
+     "inserts_found": 31,
+     "inserts": 54,
+     "insert_recall": 0.5741,
+     "auc_scored": 0.6213,
+     "sci_nonpositive": 0,
+     "sci_outside_training_range": 0
+    },
+    "1001": {
+     "scored": 402,
+     "scored_true": 183,
+     "scored_antisense": 169,
+     "tp_calls": 177,
+     "true_tp_calls": 98,
+     "precision": 0.5537,
+     "sense_tp_calls": 122,
+     "sense_precision": 0.8033,
+     "antisense_tp_calls": 55,
+     "inserts_found": 35,
+     "inserts": 54,
+     "insert_recall": 0.6481,
+     "auc_scored": 0.6156,
+     "sci_nonpositive": 0,
+     "sci_outside_training_range": 0
+    }
+   },
+   "summary": {
+    "scored": {
+     "mean": 406,
+     "sd": 4.5826,
+     "min": 402,
+     "max": 411,
+     "n": 3
+    },
+    "tp_calls": {
+     "mean": 182,
+     "sd": 6.245,
+     "min": 177,
+     "max": 189,
+     "n": 3
+    },
+    "true_tp_calls": {
+     "mean": 99.3333,
+     "sd": 5.1316,
+     "min": 95,
+     "max": 105,
+     "n": 3
+    },
+    "precision": {
+     "mean": 0.5457,
+     "sd": 0.0155,
+     "min": 0.5278,
+     "max": 0.5556,
+     "n": 3
+    },
+    "inserts_found": {
+     "mean": 33,
+     "sd": 2.0,
+     "min": 31,
+     "max": 35,
+     "n": 3
+    },
+    "sense_precision": {
+     "mean": 0.8054,
+     "sd": 0.0022,
+     "min": 0.8033,
+     "max": 0.8077,
+     "n": 3
+    }
+   },
+   "tp_jaccard_between_seeds": {
+    "min": 0.6712,
+    "max": 0.7,
+    "mean": 0.688,
+    "pairs": 3
+   }
+  },
+  "B3_sissiz_unpatched_vs_patched": {
+   "seed": 1234,
+   "unpatched": {
+    "scored": 411,
+    "scored_true": 183,
+    "scored_antisense": 175,
+    "tp_calls": 189,
+    "true_tp_calls": 105,
+    "precision": 0.5556,
+    "sense_tp_calls": 130,
+    "sense_precision": 0.8077,
+    "antisense_tp_calls": 59,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6519,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "patched": {
+    "scored": 411,
+    "scored_true": 183,
+    "scored_antisense": 175,
+    "tp_calls": 189,
+    "true_tp_calls": 105,
+    "precision": 0.5556,
+    "sense_tp_calls": 130,
+    "sense_precision": 0.8077,
+    "antisense_tp_calls": 59,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6519,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "agreement": {
+    "scored": [
+     411,
+     411
+    ],
+    "scored_jaccard": 1.0,
+    "tp": [
+     189,
+     189
+    ],
+    "tp_jaccard": 1.0,
+    "shared": 411,
+    "shared_identical_features": 411,
+    "shared_identical_share": 1.0,
+    "identical_runs": true
+   }
+  },
+  "B4_fixes": {
+   "seed": 1234,
+   "without_fixes": {
+    "scored": 330,
+    "scored_true": 180,
+    "scored_antisense": 100,
+    "tp_calls": 145,
+    "true_tp_calls": 93,
+    "precision": 0.6414,
+    "sense_tp_calls": 116,
+    "sense_precision": 0.8017,
+    "antisense_tp_calls": 29,
+    "inserts_found": 31,
+    "inserts": 54,
+    "insert_recall": 0.5741,
+    "auc_scored": 0.6424,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "with_fixes": {
+    "scored": 397,
+    "scored_true": 180,
+    "scored_antisense": 167,
+    "tp_calls": 166,
+    "true_tp_calls": 93,
+    "precision": 0.5602,
+    "sense_tp_calls": 116,
+    "sense_precision": 0.8017,
+    "antisense_tp_calls": 50,
+    "inserts_found": 31,
+    "inserts": 54,
+    "insert_recall": 0.5741,
+    "auc_scored": 0.633,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "agreement": {
+    "scored": [
+     330,
+     397
+    ],
+    "scored_jaccard": 0.6598,
+    "tp": [
+     145,
+     166
+    ],
+    "tp_jaccard": 0.6811,
+    "shared": 289,
+    "shared_identical_features": 217,
+    "shared_identical_share": 0.7509,
+    "identical_runs": false
+   },
+   "sense_agreement": {
+    "scored": [
+     230,
+     230
+    ],
+    "scored_jaccard": 0.7829,
+    "tp": [
+     116,
+     116
+    ],
+    "tp_jaccard": 0.8125,
+    "shared": 202,
+    "shared_identical_features": 202,
+    "shared_identical_share": 1.0,
+    "identical_runs": false
+   },
+   "sense_by_window": {
+    "n": [
+     230,
+     230
+    ],
+    "shared": 230,
+    "same_calls": 230,
+    "tp": [
+     116,
+     116
+    ],
+    "moved": 28,
+    "max_shift": 1,
+    "identical_windows": true
+   }
+  },
+  "B9_prefilter": {
+   "without": {
+    "scored": 411,
+    "scored_true": 183,
+    "scored_antisense": 175,
+    "tp_calls": 189,
+    "true_tp_calls": 105,
+    "precision": 0.5556,
+    "sense_tp_calls": 130,
+    "sense_precision": 0.8077,
+    "antisense_tp_calls": 59,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6519,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "with": {
+    "scored": 325,
+    "scored_true": 145,
+    "scored_antisense": 141,
+    "tp_calls": 151,
+    "true_tp_calls": 82,
+    "precision": 0.543,
+    "sense_tp_calls": 103,
+    "sense_precision": 0.7961,
+    "antisense_tp_calls": 48,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6296,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "tool_seconds_without": {
+    "R-scape": 193.129,
+    "RNAalifold": 17.23,
+    "SISSIz": 66757.741
+   },
+   "tool_seconds_with": {
+    "R-scape": 148.316,
+    "RNAalifold": 12.183,
+    "SISSIz": 41023.785
+   },
+   "windows_without": 1980,
+   "windows_with": 1463,
+   "agreement": {
+    "scored": [
+     411,
+     325
+    ],
+    "scored_jaccard": 0.7908,
+    "tp": [
+     189,
+     151
+    ],
+    "tp_jaccard": 0.7989,
+    "shared": 325,
+    "shared_identical_features": 325,
+    "shared_identical_share": 1.0,
+    "identical_runs": false
+   }
+  },
+  "B12_gpu_arm": {
+   "parity": {
+    "n": [
+     411,
+     411
+    ],
+    "only_first": 0,
+    "only_second": 0,
+    "max_rel_diff": 0.0,
+    "label_mismatches": 0,
+    "equal": true
+   },
+   "gpu_build_commit": "b6452d4",
+   "wall_s": [
+    5599.8,
+    155.5
+   ],
+   "sissiz_tool_seconds": [
+    66757.7,
+    1609.1
+   ],
+   "cpu_run_date": "2026-10-23",
+   "machine": "tansel-Alienware-Area-51-R5"
+  },
+  "B13_seed_vote": {
+   "machine": "gpubox1",
+   "seeds": [
+    1234,
+    999,
+    1001,
+    1002,
+    1003,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005
+   ],
+   "vote_rule": "TP in at least 3 of 5 runs",
+   "single_run_tp_jaccard": {
+    "mean": 0.7004,
+    "min": 0.659,
+    "max": 0.735,
+    "pairs": 45
+   },
+   "vote_a_vs_vote_b_tp_jaccard": 0.8377,
+   "vote_a": {
+    "tp_calls": 176,
+    "true_tp_calls": 95,
+    "precision": 0.5398,
+    "sense_precision": 0.7983,
+    "inserts_found": 32
+   },
+   "vote_b": {
+    "tp_calls": 175,
+    "true_tp_calls": 97,
+    "precision": 0.5543,
+    "sense_precision": 0.7951,
+    "inserts_found": 32
+   },
+   "single_runs": {
+    "tp_calls": {
+     "mean": 180.1,
+     "min": 171,
+     "max": 191
+    },
+    "true_tp_calls": {
+     "mean": 99.5,
+     "min": 90,
+     "max": 107
+    },
+    "precision": {
+     "mean": 0.5523,
+     "min": 0.5143,
+     "max": 0.5879
+    },
+    "inserts_found": {
+     "mean": 32.8,
+     "min": 31,
+     "max": 35
+    }
+   }
+  },
+  "B_scaling": {
+   "bench": "scaling",
+   "files": [
+    "/home/tansel/Dev/pyecsfinder/source-raw/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00001_file_6.maf",
+    "/home/tansel/Dev/pyecsfinder/source-raw/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00002_file_7.maf",
+    "/home/tansel/Dev/pyecsfinder/source-raw/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00002_file_8.maf",
+    "/home/tansel/Dev/pyecsfinder/source-raw/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_1.maf",
+    "/home/tansel/Dev/pyecsfinder/source-raw/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_6.maf"
+   ],
+   "port_commit": "920edc39fc716626dbdc8b731f6eb7da1d424f8a",
+   "runs": [
+    {
+     "workers": 1,
+     "exit": 0,
+     "wall_s": 422.57360319898,
+     "max_rss": 91631616,
+     "tool_seconds": {
+      "R-scape": 4.457,
+      "RNAalifold": 0.258,
+      "SISSIz": 413.603
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "0f83481c6e70701eca3fecc9372af45df055929ea6d4cc737e5b882c0b1c79f2"
+    },
+    {
+     "workers": 2,
+     "exit": 0,
+     "wall_s": 218.0779792680114,
+     "max_rss": 91394048,
+     "tool_seconds": {
+      "R-scape": 4.445,
+      "RNAalifold": 0.275,
+      "SISSIz": 413.542
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "0f83481c6e70701eca3fecc9372af45df055929ea6d4cc737e5b882c0b1c79f2"
+    },
+    {
+     "workers": 4,
+     "exit": 0,
+     "wall_s": 116.94419851098792,
+     "max_rss": 91516928,
+     "tool_seconds": {
+      "R-scape": 4.473,
+      "RNAalifold": 0.257,
+      "SISSIz": 414.085
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "0f83481c6e70701eca3fecc9372af45df055929ea6d4cc737e5b882c0b1c79f2"
+    },
+    {
+     "workers": 8,
+     "exit": 0,
+     "wall_s": 73.72516220097896,
+     "max_rss": 91566080,
+     "tool_seconds": {
+      "R-scape": 5.273,
+      "RNAalifold": 0.295,
+      "SISSIz": 522.872
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "0f83481c6e70701eca3fecc9372af45df055929ea6d4cc737e5b882c0b1c79f2"
+    },
+    {
+     "workers": 12,
+     "exit": 0,
+     "wall_s": 71.12834807101171,
+     "max_rss": 91480064,
+     "tool_seconds": {
+      "R-scape": 6.169,
+      "RNAalifold": 0.369,
+      "SISSIz": 717.102
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "0f83481c6e70701eca3fecc9372af45df055929ea6d4cc737e5b882c0b1c79f2"
+    }
+   ],
+   "_machine": "gpubox1"
+  }
+ },
+ "mac": {
+  "B1_parity_java_vs_legacy": {
+   "n": [
+    326,
+    326
+   ],
+   "only_first": 0,
+   "only_second": 0,
+   "max_rel_diff": 2.0468472200184222e-16,
+   "label_mismatches": 0,
+   "equal": true
+  },
+  "B6_speed_memory": {
+   "machine": "mac",
+   "java_total_s": 1171.8,
+   "port_total_s": 1123.6,
+   "median_per_file_ratio_java_over_port": 1.109,
+   "java_max_rss_mb": 303.3,
+   "port_max_rss_mb": 136.5,
+   "note": "same files, tools, SISSIz build and seed, run file by file with the same worker count; RSS is the largest single process, not the sum over workers"
+  },
+  "java_seeded_labelled": {
+   "scored": 326,
+   "scored_true": 179,
+   "scored_antisense": 98,
+   "tp_calls": 163,
+   "true_tp_calls": 111,
+   "precision": 0.681,
+   "sense_tp_calls": 132,
+   "sense_precision": 0.8409,
+   "antisense_tp_calls": 31,
+   "inserts_found": 35,
+   "inserts": 54,
+   "insert_recall": 0.6481,
+   "auc_scored": 0.6801,
+   "sci_nonpositive": 120,
+   "sci_outside_training_range": 139
+  },
+  "B1_positive_control_java_vs_fixes": {
+   "n": [
+    326,
+    397
+   ],
+   "only_first": 111,
+   "only_second": 182,
+   "max_rel_diff": 1.1343837489419883,
+   "label_mismatches": 23,
+   "equal": false
+  },
+  "B2a_java_unseeded_repeat": {
+   "scored": [
+    316,
+    324
+   ],
+   "scored_jaccard": 0.8234,
+   "tp": [
+    172,
+    173
+   ],
+   "tp_jaccard": 0.6351,
+   "shared": 289,
+   "shared_identical_features": 0,
+   "shared_identical_share": 0.0,
+   "identical_runs": false
+  },
+  "B2b_java_seeded_repeat": {
+   "scored": [
+    326,
+    326
+   ],
+   "scored_jaccard": 1.0,
+   "tp": [
+    163,
+    163
+   ],
+   "tp_jaccard": 1.0,
+   "shared": 326,
+   "shared_identical_features": 326,
+   "shared_identical_share": 1.0,
+   "identical_runs": true
+  },
+  "B2c_port_workers_repeat": {
+   "scored": [
+    411,
+    411
+   ],
+   "scored_jaccard": 1.0,
+   "tp": [
+    189,
+    189
+   ],
+   "tp_jaccard": 1.0,
+   "shared": 411,
+   "shared_identical_features": 411,
+   "shared_identical_share": 1.0,
+   "identical_runs": true
+  },
+  "B2d_seed_spread": {
+   "machine": "mac",
+   "seeds": [
+    999,
+    1001,
+    1234
+   ],
+   "per_seed": {
+    "1234": {
+     "scored": 411,
+     "scored_true": 183,
+     "scored_antisense": 175,
+     "tp_calls": 189,
+     "true_tp_calls": 105,
+     "precision": 0.5556,
+     "sense_tp_calls": 130,
+     "sense_precision": 0.8077,
+     "antisense_tp_calls": 59,
+     "inserts_found": 33,
+     "inserts": 54,
+     "insert_recall": 0.6111,
+     "auc_scored": 0.6521,
+     "sci_nonpositive": 0,
+     "sci_outside_training_range": 0
+    },
+    "999": {
+     "scored": 405,
+     "scored_true": 181,
+     "scored_antisense": 175,
+     "tp_calls": 180,
+     "true_tp_calls": 95,
+     "precision": 0.5278,
+     "sense_tp_calls": 118,
+     "sense_precision": 0.8051,
+     "antisense_tp_calls": 62,
+     "inserts_found": 31,
+     "inserts": 54,
+     "insert_recall": 0.5741,
+     "auc_scored": 0.621,
+     "sci_nonpositive": 0,
+     "sci_outside_training_range": 0
+    },
+    "1001": {
+     "scored": 402,
+     "scored_true": 183,
+     "scored_antisense": 169,
+     "tp_calls": 177,
+     "true_tp_calls": 98,
+     "precision": 0.5537,
+     "sense_tp_calls": 122,
+     "sense_precision": 0.8033,
+     "antisense_tp_calls": 55,
+     "inserts_found": 35,
+     "inserts": 54,
+     "insert_recall": 0.6481,
+     "auc_scored": 0.6153,
+     "sci_nonpositive": 0,
+     "sci_outside_training_range": 0
+    }
+   },
+   "summary": {
+    "scored": {
+     "mean": 406,
+     "sd": 4.5826,
+     "min": 402,
+     "max": 411,
+     "n": 3
+    },
+    "tp_calls": {
+     "mean": 182,
+     "sd": 6.245,
+     "min": 177,
+     "max": 189,
+     "n": 3
+    },
+    "true_tp_calls": {
+     "mean": 99.3333,
+     "sd": 5.1316,
+     "min": 95,
+     "max": 105,
+     "n": 3
+    },
+    "precision": {
+     "mean": 0.5457,
+     "sd": 0.0155,
+     "min": 0.5278,
+     "max": 0.5556,
+     "n": 3
+    },
+    "inserts_found": {
+     "mean": 33,
+     "sd": 2.0,
+     "min": 31,
+     "max": 35,
+     "n": 3
+    },
+    "sense_precision": {
+     "mean": 0.8054,
+     "sd": 0.0022,
+     "min": 0.8033,
+     "max": 0.8077,
+     "n": 3
+    }
+   },
+   "tp_jaccard_between_seeds": {
+    "min": 0.6712,
+    "max": 0.7,
+    "mean": 0.688,
+    "pairs": 3
+   }
+  },
+  "B3_sissiz_unpatched_vs_patched": {
+   "seed": 1234,
+   "unpatched": {
+    "scored": 411,
+    "scored_true": 183,
+    "scored_antisense": 175,
+    "tp_calls": 224,
+    "true_tp_calls": 124,
+    "precision": 0.5536,
+    "sense_tp_calls": 152,
+    "sense_precision": 0.8158,
+    "antisense_tp_calls": 72,
+    "inserts_found": 38,
+    "inserts": 54,
+    "insert_recall": 0.7037,
+    "auc_scored": 0.6656,
+    "sci_nonpositive": 178,
+    "sci_outside_training_range": 190
+   },
+   "patched": {
+    "scored": 411,
+    "scored_true": 183,
+    "scored_antisense": 175,
+    "tp_calls": 189,
+    "true_tp_calls": 105,
+    "precision": 0.5556,
+    "sense_tp_calls": 130,
+    "sense_precision": 0.8077,
+    "antisense_tp_calls": 59,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6521,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "agreement": {
+    "scored": [
+     411,
+     411
+    ],
+    "scored_jaccard": 1.0,
+    "tp": [
+     224,
+     189
+    ],
+    "tp_jaccard": 0.8035,
+    "shared": 411,
+    "shared_identical_features": 203,
+    "shared_identical_share": 0.4939,
+    "identical_runs": false
+   }
+  },
+  "B4_fixes": {
+   "seed": 1234,
+   "without_fixes": {
+    "scored": 330,
+    "scored_true": 180,
+    "scored_antisense": 100,
+    "tp_calls": 145,
+    "true_tp_calls": 93,
+    "precision": 0.6414,
+    "sense_tp_calls": 116,
+    "sense_precision": 0.8017,
+    "antisense_tp_calls": 29,
+    "inserts_found": 31,
+    "inserts": 54,
+    "insert_recall": 0.5741,
+    "auc_scored": 0.6423,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "with_fixes": {
+    "scored": 397,
+    "scored_true": 180,
+    "scored_antisense": 167,
+    "tp_calls": 166,
+    "true_tp_calls": 93,
+    "precision": 0.5602,
+    "sense_tp_calls": 116,
+    "sense_precision": 0.8017,
+    "antisense_tp_calls": 50,
+    "inserts_found": 31,
+    "inserts": 54,
+    "insert_recall": 0.5741,
+    "auc_scored": 0.6327,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "agreement": {
+    "scored": [
+     330,
+     397
+    ],
+    "scored_jaccard": 0.6598,
+    "tp": [
+     145,
+     166
+    ],
+    "tp_jaccard": 0.6811,
+    "shared": 289,
+    "shared_identical_features": 217,
+    "shared_identical_share": 0.7509,
+    "identical_runs": false
+   },
+   "sense_agreement": {
+    "scored": [
+     230,
+     230
+    ],
+    "scored_jaccard": 0.7829,
+    "tp": [
+     116,
+     116
+    ],
+    "tp_jaccard": 0.8125,
+    "shared": 202,
+    "shared_identical_features": 202,
+    "shared_identical_share": 1.0,
+    "identical_runs": false
+   },
+   "sense_by_window": {
+    "n": [
+     230,
+     230
+    ],
+    "shared": 230,
+    "same_calls": 230,
+    "tp": [
+     116,
+     116
+    ],
+    "moved": 28,
+    "max_shift": 1,
+    "identical_windows": true
+   }
+  },
+  "B9_prefilter": {
+   "without": {
+    "scored": 411,
+    "scored_true": 183,
+    "scored_antisense": 175,
+    "tp_calls": 189,
+    "true_tp_calls": 105,
+    "precision": 0.5556,
+    "sense_tp_calls": 130,
+    "sense_precision": 0.8077,
+    "antisense_tp_calls": 59,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6521,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "with": {
+    "scored": 325,
+    "scored_true": 145,
+    "scored_antisense": 141,
+    "tp_calls": 151,
+    "true_tp_calls": 82,
+    "precision": 0.543,
+    "sense_tp_calls": 103,
+    "sense_precision": 0.7961,
+    "antisense_tp_calls": 48,
+    "inserts_found": 33,
+    "inserts": 54,
+    "insert_recall": 0.6111,
+    "auc_scored": 0.6295,
+    "sci_nonpositive": 0,
+    "sci_outside_training_range": 0
+   },
+   "tool_seconds_without": {
+    "R-scape": 89.773,
+    "RNAalifold": 8.57,
+    "SISSIz": 16510.342
+   },
+   "tool_seconds_with": {
+    "R-scape": 69.245,
+    "RNAalifold": 6.203,
+    "SISSIz": 10223.989
+   },
+   "windows_without": 1980,
+   "windows_with": 1463,
+   "agreement": {
+    "scored": [
+     411,
+     325
+    ],
+    "scored_jaccard": 0.7908,
+    "tp": [
+     189,
+     151
+    ],
+    "tp_jaccard": 0.7989,
+    "shared": 325,
+    "shared_identical_features": 325,
+    "shared_identical_share": 1.0,
+    "identical_runs": false
+   }
+  },
+  "B_scaling": {
+   "bench": "scaling",
+   "files": [
+    "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00001_file_6.maf",
+    "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00002_file_7.maf",
+    "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00002_file_8.maf",
+    "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_1.maf",
+    "/Users/tansel/Dev/ECSFinder/hybrid_blocks/50_65_10species_output_2025/RF00004_file_6.maf"
+   ],
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "runs": [
+    {
+     "workers": 1,
+     "exit": 0,
+     "wall_s": 166.20725762471557,
+     "max_rss": 118718464,
+     "tool_seconds": {
+      "R-scape": 2.426,
+      "RNAalifold": 0.189,
+      "SISSIz": 161.569
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "97788afc44396658cbf31f5ab2f8dde510c8c84bd6524fcbdd8d904e97227394"
+    },
+    {
+     "workers": 2,
+     "exit": 0,
+     "wall_s": 86.48454529186711,
+     "max_rss": 121618432,
+     "tool_seconds": {
+      "R-scape": 2.444,
+      "RNAalifold": 0.178,
+      "SISSIz": 162.595
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "97788afc44396658cbf31f5ab2f8dde510c8c84bd6524fcbdd8d904e97227394"
+    },
+    {
+     "workers": 4,
+     "exit": 0,
+     "wall_s": 47.23682512529194,
+     "max_rss": 113721344,
+     "tool_seconds": {
+      "R-scape": 2.463,
+      "RNAalifold": 0.18,
+      "SISSIz": 165.823
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "97788afc44396658cbf31f5ab2f8dde510c8c84bd6524fcbdd8d904e97227394"
+    },
+    {
+     "workers": 8,
+     "exit": 0,
+     "wall_s": 28.786190667189658,
+     "max_rss": 117719040,
+     "tool_seconds": {
+      "R-scape": 2.837,
+      "RNAalifold": 0.201,
+      "SISSIz": 195.303
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "97788afc44396658cbf31f5ab2f8dde510c8c84bd6524fcbdd8d904e97227394"
+    },
+    {
+     "workers": 12,
+     "exit": 0,
+     "wall_s": 24.479458916932344,
+     "max_rss": 117178368,
+     "tool_seconds": {
+      "R-scape": 3.378,
+      "RNAalifold": 0.255,
+      "SISSIz": 232.307
+     },
+     "counts": {
+      "block_timeouts": 0,
+      "blocks_scored": 5,
+      "blocks_skipped": 0,
+      "candidates": 104,
+      "dropped": 87,
+      "kept": 17,
+      "timeouts": 0,
+      "tp": 9,
+      "windows": 52
+     },
+     "final_sha256": "97788afc44396658cbf31f5ab2f8dde510c8c84bd6524fcbdd8d904e97227394"
+    }
+   ],
+   "_machine": "mac"
+  },
+  "B_resume": {
+   "bench": "resume",
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "stop_after_s": 695.883300437592,
+   "exit_on_stop": 130,
+   "shards_after_stop": 42,
+   "first_part_s": 763.5207987502217,
+   "resume_exit": 0,
+   "resume_s": 801.0403178748675,
+   "uninterrupted_s": 1391.766600875184,
+   "identical_to_uninterrupted": {
+    "final.csv": true,
+    "predictions.csv": true,
+    "drops.tsv": true,
+    "ecs.bed": true,
+    "ecs.gff3": true,
+    "tp_summary.tsv": true
+   },
+   "blocks_resumed": 42,
+   "_machine": "mac"
+  },
+  "B_ucsc": {
+   "bench": "ucsc",
+   "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+   "runs": {
+    "java_epo": {
+     "exit": 0,
+     "wall_s": 27.727234499994665,
+     "blocks_read": 2,
+     "scored": 11,
+     "tp": 10,
+     "final_sha256": "b34448d9affc1f9857227eb7f37ead901ce99c1de4a63171d33a6c4bc2027d5e"
+    },
+    "java_ucsc": {
+     "exit": 1,
+     "wall_s": 1.6789084170013666,
+     "blocks_read": 2,
+     "scored": 0,
+     "tp": 0,
+     "final_sha256": "80f2d7ce3fbfe73cc980f8c29bbd33ce2f37d0634eea337755e07eea60016670"
+    },
+    "port_legacy_ucsc": {
+     "exit": 0,
+     "wall_s": 0.28233091719448566,
+     "blocks_read": 2,
+     "scored": 0,
+     "tp": 0,
+     "final_sha256": "35aad84c9a14de1ea06da31ba39b733442ae43f3786505a296f1b1acddbd7762"
+    },
+    "port_default_epo": {
+     "exit": 0,
+     "wall_s": 43.621518625412136,
+     "blocks_read": 2,
+     "scored": 12,
+     "tp": 6,
+     "final_sha256": "f947e86b948cc49c53aa18a92ba12ca09432c9419abc9ec64bbc10c9b6631491"
+    },
+    "port_default_ucsc": {
+     "exit": 0,
+     "wall_s": 42.82805283321068,
+     "blocks_read": 2,
+     "scored": 12,
+     "tp": 6,
+     "final_sha256": "f947e86b948cc49c53aa18a92ba12ca09432c9419abc9ec64bbc10c9b6631491"
+    }
+   },
+   "_machine": "mac"
+  }
+ },
+ "B11_cross_platform": {
+  "machines": [
+   "gpubox1",
+   "mac"
+  ],
+  "arms": {
+   "P-def": {
+    "n": [
+     411,
+     411
+    ],
+    "shared": 411,
+    "same_calls": 411,
+    "max_rel_diff": 0.1128
+   },
+   "P-seed2": {
+    "n": [
+     405,
+     405
+    ],
+    "shared": 405,
+    "same_calls": 405,
+    "max_rel_diff": 0.092
+   },
+   "P-def-s1001": {
+    "n": [
+     402,
+     402
+    ],
+    "shared": 402,
+    "same_calls": 402,
+    "max_rel_diff": 0.1043
+   },
+   "P-legp": {
+    "n": [
+     330,
+     330
+    ],
+    "shared": 330,
+    "same_calls": 330,
+    "max_rel_diff": 0.2012
+   }
+  },
+  "candidates": 1548,
+  "same_calls": 1548,
+  "all_calls_agree": true,
+  "max_rel_diff": 0.2012,
+  "features_differing": [
+   "average_MFE_sample",
+   "log_min_evalue",
+   "sd_sample",
+   "zscore"
+  ]
+ },
+ "B10_classifier": {
+  "check_rows": 4236,
+  "by_kind": {
+   "train": 1574,
+   "split": 1662,
+   "outside": 1000
+  },
+  "mismatches": 0,
+  "backend": "python",
+  "python_ms_per_row": 0.72
+ }
+}

@@ -6,7 +6,7 @@ et al., *Nucleic Acids Research* 2025, gkaf780) and uses the same trained random
 forest. This manual covers installing it, running it, reading its outputs and
 running it at genome scale.
 
-Version 0.1.0.
+Version 0.1.1.
 
 Contents
 
@@ -63,7 +63,7 @@ Each candidate has nine features: `min_energy`, `pseudo_energy`,
 git clone <repository URL> pyecsfinder && cd pyecsfinder
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .
-pyecsfinder --version          # pyecsfinder 0.1.0
+pyecsfinder --version          # pyecsfinder 0.1.1
 ```
 
 Python 3.10 or newer. The package has no Python dependencies. It installs three

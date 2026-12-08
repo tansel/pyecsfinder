@@ -1,0 +1,46 @@
+{
+ "bench": "ucsc",
+ "port_commit": "10870da3fb1963ff91e69dfe76bb58d4a3fd140b",
+ "runs": {
+  "java_epo": {
+   "exit": 0,
+   "wall_s": 27.727234499994665,
+   "blocks_read": 2,
+   "scored": 11,
+   "tp": 10,
+   "final_sha256": "b34448d9affc1f9857227eb7f37ead901ce99c1de4a63171d33a6c4bc2027d5e"
+  },
+  "java_ucsc": {
+   "exit": 1,
+   "wall_s": 1.6789084170013666,
+   "blocks_read": 2,
+   "scored": 0,
+   "tp": 0,
+   "final_sha256": "80f2d7ce3fbfe73cc980f8c29bbd33ce2f37d0634eea337755e07eea60016670"
+  },
+  "port_legacy_ucsc": {
+   "exit": 0,
+   "wall_s": 0.28233091719448566,
+   "blocks_read": 2,
+   "scored": 0,
+   "tp": 0,
+   "final_sha256": "35aad84c9a14de1ea06da31ba39b733442ae43f3786505a296f1b1acddbd7762"
+  },
+  "port_default_epo": {
+   "exit": 0,
+   "wall_s": 43.621518625412136,
+   "blocks_read": 2,
+   "scored": 12,
+   "tp": 6,
+   "final_sha256": "f947e86b948cc49c53aa18a92ba12ca09432c9419abc9ec64bbc10c9b6631491"
+  },
+  "port_default_ucsc": {
+   "exit": 0,
+   "wall_s": 42.82805283321068,
+   "blocks_read": 2,
+   "scored": 12,
+   "tp": 6,
+   "final_sha256": "f947e86b948cc49c53aa18a92ba12ca09432c9419abc9ec64bbc10c9b6631491"
+  }
+ }
+}

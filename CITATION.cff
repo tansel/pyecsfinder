@@ -6,7 +6,7 @@ type: software
 authors:
   - family-names: Ersavas
     given-names: Tansel
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-12-09
 license: Apache-2.0
 doi: 10.5281/zenodo.24985947
