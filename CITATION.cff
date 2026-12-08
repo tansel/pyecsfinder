@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use PyECSFinder, please cite it as below, and cite ECSFinder."
+title: "PyECSFinder"
+abstract: "A Python reimplementation of ECSFinder, which predicts evolutionarily conserved RNA secondary structures from genome alignments."
+type: software
+authors:
+  - family-names: Ersavas
+    given-names: Tansel
+version: 0.1.0
+date-released: 2026-12-09
+license: Apache-2.0
+repository-code: "https://github.com/tansel/pyecsfinder"
+keywords:
+  - RNA secondary structure
+  - comparative genomics
+  - ECSFinder
+  - SISSIz
+references:
+  - type: article
+    title: "ECSFinder: optimized prediction of evolutionarily conserved RNA secondary structures from genome sequences"
+    authors:
+      - family-names: Gaonac'h-Lovejoy
+        given-names: Vanda
+      - family-names: Mattick
+        given-names: John S.
+      - family-names: Sauvageau
+        given-names: Martin
+      - family-names: Smith
+        given-names: Martin A.
+    journal: "Nucleic Acids Research"
+    volume: 53
+    year: 2025
+    doi: 10.1093/nar/gkaf780

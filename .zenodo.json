@@ -1,0 +1,11 @@
+{
+  "title": "PyECSFinder",
+  "upload_type": "software",
+  "description": "A Python reimplementation of ECSFinder, which predicts evolutionarily conserved RNA secondary structures from genome alignments. It uses ECSFinder's trained model, released under Apache-2.0 with the permission of Vanda Gaonac'h-Lovejoy. The SISSIz patch in patches/ is GPL-2.0-or-later; see NOTICE.",
+  "creators": [{"name": "Ersavas, Tansel"}],
+  "license": "apache-2.0",
+  "keywords": ["RNA secondary structure", "comparative genomics", "ECSFinder", "SISSIz"],
+  "related_identifiers": [
+    {"identifier": "10.1093/nar/gkaf780", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}
